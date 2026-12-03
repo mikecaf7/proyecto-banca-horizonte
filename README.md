@@ -24,6 +24,10 @@ informe/                        # informe (Word) y presentación (PowerPoint)
 Los tres integrantes participamos en todas las etapas: limpieza de datos (Python), tablero (Excel), modelo (scikit-learn), informe, presentación y repositorio.
 
 ## Cómo ejecutar el cuaderno
+**Opción fácil (sin instalar nada):** abrirlo en Google Colab con este enlace y elegir *Entorno de ejecución → Ejecutar todas*:
+https://colab.research.google.com/github/mikecaf7/proyecto-banca-horizonte/blob/main/notebooks/caso1_banca_horizonte.ipynb
+
+**En la computadora (Anaconda o Python):**
 ```bash
 pip install pandas numpy matplotlib scikit-learn jupyter
 cd notebooks
